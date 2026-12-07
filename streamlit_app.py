@@ -162,7 +162,8 @@ elif pagina == "Contato":
                      "mensagem": {"stringValue": mensagem}
                  }
               }
-               requests.post(url, json=dados)
+               r = requests.post(url, json=dados)
+               st.write(r.status_code, r.text)
                st.success(
                     "Formulário preenchido com sucesso! "
                     "Esta é uma demonstração."
