@@ -34,13 +34,13 @@ Como funciona o caminho até o título
 • Dérbi das Américas: O campeão da Libertadores enfrenta o campeão da Concacaf em jogo único.
 • Copa Challenger: O vencedor do Dérbi das Américas enfrenta o campeão da Copa África-Ásia-Pacífico em jogo único.
 • Final da Copa Intercontinental: O vencedor da Copa Challenger enfrenta o campeão da Liga dos Campeões da UEFA (Champions League) em jogo único para decidir o título..",
-        "imagem": "https://picsum.photos/seed/projeto1/800/350"
+        "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDYuPgOiSdkYKXeXpntATr_MQZtsoKbcuQTD1VDT4Iig&s"
     },
     {
-        "titulo": "Minha segunda publicação",
-        "autor": "Seu nome",
-        "texto": ".",
-        "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDYuPgOiSdkYKXeXpntATr_MQZtsoKbcuQTD1VDT4Iig&s"
+        "titulo": "Regras do intercontinental",
+        "autor": "Guilherme Silva Xavier",
+        "texto": "A Copa Intercontinental da FIFA é disputada anualmente em formato eliminatório de jogo único entre os campeões das seis confederações continentais (AFC, CAF, CONCACAF, CONMEBOL, OFC e UEFA), com o representante europeu entrando direto na final. Em caso de empate após 90 minutos em qualquer fase, há prorrogação de 30 minutos (dois tempos de 15) e, se persistir a igualdade, disputa por pênaltis.",
+        "imagem": "https://thumb.wikimedia.org/wikipedia/pt/thumb/9/95/Copa_Intercontinental_da_FIFA.png/250px-Copa_Intercontinental_da_FIFA.png?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail"
     }
 ]
 
@@ -48,8 +48,8 @@ Como funciona o caminho até o título
 # CABEÇALHO
 # ==========================================
 
-st.title(NOME_SITE)
-st.write(DESCRICAO)
+st.title(Intercontinental)
+st.write(Regras e curiosidades sobre o intercontinental)
 st.divider()
 
 # ==========================================
@@ -79,7 +79,7 @@ if pagina == "Início":
     # ALTERE o texto de apresentação
     st.write(
         "Este é o meu projeto final do Curso de Programação Web. "
-        "Aqui você encontrará conteúdos sobre o tema escolhido."
+        "Aqui você encontrará conteúdos sobre o intercontinental."
     )
 
     st.subheader("Publicações")
@@ -106,9 +106,9 @@ if pagina == "Início":
 # PÁGINA SOBRE
 # ==========================================
 
-elif pagina == "Sobre":
+elif pagina == "Sobre o intercotinental":
 
-    st.header("Sobre o projeto")
+    st.header("Sobre um dos maiores campeonato de clubes do futebol.")
 
     # ALTERE as informações abaixo
     st.write(
@@ -119,14 +119,14 @@ elif pagina == "Sobre":
     st.subheader("Objetivo")
 
     st.write(
-        "Apresente aqui o objetivo do seu projeto "
-        "e explique para quem ele foi desenvolvido."
+        "Ajudar pessoas a descobrir curiosidades sobre o intercontinental"
+        "Fãs de futebol."
     )
 
     st.subheader("Sobre a autora")
 
     st.write(
-        "Meu nome é SEU NOME e este é o meu projeto."
+        "Meu nome é Guilherme Silva Xavier e este é o meu projeto."
     )
 
 # ==========================================
