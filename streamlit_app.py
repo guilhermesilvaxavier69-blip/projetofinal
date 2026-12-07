@@ -33,8 +33,7 @@ Como funciona o caminho até o título
 • Copa África-Ásia-Pacífico: O campeão da Oceania enfrenta o campeão da África ou da Ásia em jogo único (a ordem alterna a cada ano e o mando é definido pelo ranking da FIFA). Quem vence encara o outro campeão restante (Ásia ou África) também em jogo único para definir o vencedor da chave.
 • Dérbi das Américas: O campeão da Libertadores enfrenta o campeão da Concacaf em jogo único.
 • Copa Challenger: O vencedor do Dérbi das Américas enfrenta o campeão da Copa África-Ásia-Pacífico em jogo único.
-• Final da Copa Intercontinental: O vencedor da Copa Challenger enfrenta o campeão da Liga dos Campeões da UEFA (Champions League) em jogo único para decidir o título...
-",
+• Final da Copa Intercontinental: O vencedor da Copa Challenger enfrenta o campeão da Liga dos Campeões da UEFA (Champions League) em jogo único para decidir o título...",
         "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDYuPgOiSdkYKXeXpntATr_MQZtsoKbcuQTD1VDT4Iig&s"
     },
     {
