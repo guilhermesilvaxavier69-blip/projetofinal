@@ -9,7 +9,7 @@ from datetime import datetime
 
 # ALTERE o título da página
 st.set_page_config(
-    page_title="Meu Projeto Final",
+    page_title="Intercontinental",
     page_icon="💻",
     layout="wide"
 )
@@ -19,22 +19,28 @@ st.set_page_config(
 # ==========================================
 
 # ALTERE o nome e a descrição do seu site
-NOME_SITE = "Meu Projeto Final"
-DESCRICAO = "Um espaço para compartilhar ideias e conhecimentos."
+NOME_SITE = "Curiosidades sobre o intercontinental"
+DESCRICAO = "Um espaço para descobrir sobre um dos maiores campeonatos de clubes do futebol."
 
 # ALTERE os textos e imagens das publicações
 POSTS = [
     {
-        "titulo": "Minha primeira publicação",
-        "autor": "Seu nome",
-        "texto": "Escreva aqui o conteúdo da primeira publicação.",
+        "titulo": "Chaveamento",
+        "autor": "Guilherme Silva Xavier",
+        "texto": "
+Como funciona o caminho até o título
+
+• Copa África-Ásia-Pacífico: O campeão da Oceania enfrenta o campeão da África ou da Ásia em jogo único (a ordem alterna a cada ano e o mando é definido pelo ranking da FIFA). Quem vence encara o outro campeão restante (Ásia ou África) também em jogo único para definir o vencedor da chave.
+• Dérbi das Américas: O campeão da Libertadores enfrenta o campeão da Concacaf em jogo único.
+• Copa Challenger: O vencedor do Dérbi das Américas enfrenta o campeão da Copa África-Ásia-Pacífico em jogo único.
+• Final da Copa Intercontinental: O vencedor da Copa Challenger enfrenta o campeão da Liga dos Campeões da UEFA (Champions League) em jogo único para decidir o título..",
         "imagem": "https://picsum.photos/seed/projeto1/800/350"
     },
     {
         "titulo": "Minha segunda publicação",
         "autor": "Seu nome",
         "texto": "Escreva aqui o conteúdo da segunda publicação.",
-        "imagem": "https://picsum.photos/seed/projeto2/800/350"
+        "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDYuPgOiSdkYKXeXpntATr_MQZtsoKbcuQTD1VDT4Iig&s"
     }
 ]
 
