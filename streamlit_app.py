@@ -39,7 +39,7 @@ Como funciona o caminho até o título
     {
         "titulo": "Minha segunda publicação",
         "autor": "Seu nome",
-        "texto": "Escreva aqui o conteúdo da segunda publicação.",
+        "texto": ".",
         "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDYuPgOiSdkYKXeXpntATr_MQZtsoKbcuQTD1VDT4Iig&s"
     }
 ]
