@@ -154,7 +154,7 @@ elif pagina == "Contato":
         if enviar:
 
             if nome and email and mensagem:
-               url = "https://googleapis.com"
+               url = "https://firestore" + "about:sanitized"
                dados = {
                   "fields": {
                      "nome": {"stringValue": nome},
