@@ -34,7 +34,7 @@ Como funciona o caminho até o título
 • Dérbi das Américas: O campeão da Libertadores enfrenta o campeão da Concacaf em jogo único.
 • Copa Challenger: O vencedor do Dérbi das Américas enfrenta o campeão da Copa África-Ásia-Pacífico em jogo único.
 • Final da Copa Intercontinental: O vencedor da Copa Challenger enfrenta o campeão da Liga dos Campeões da UEFA (Champions League) em jogo único para decidir o título...
-"",
+""',
         "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDYuPgOiSdkYKXeXpntATr_MQZtsoKbcuQTD1VDT4Iig&s"
     },
     {
