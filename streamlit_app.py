@@ -27,8 +27,7 @@ POSTS = [
     {
         "titulo": "Chaveamento",
         "autor": "Guilherme Silva Xavier",
-        "texto":"
-Como funciona o caminho até o título
+        "texto": "Como funciona o caminho até o título
 
 • Copa África-Ásia-Pacífico: O campeão da Oceania enfrenta o campeão da África ou da Ásia em jogo único (a ordem alterna a cada ano e o mando é definido pelo ranking da FIFA). Quem vence encara o outro campeão restante (Ásia ou África) também em jogo único para definir o vencedor da chave.
 • Dérbi das Américas: O campeão da Libertadores enfrenta o campeão da Concacaf em jogo único.
