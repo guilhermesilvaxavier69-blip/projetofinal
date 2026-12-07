@@ -49,8 +49,8 @@ Como funciona o caminho até o título
 # CABEÇALHO
 # ==========================================
 
-st.title(Intercontinental)
-st.write(Regras e curiosidades sobre o intercontinental)
+st.title("Intercontinental")
+st.write("Regras e curiosidades sobre o intercontinental")
 st.divider()
 
 # ==========================================
