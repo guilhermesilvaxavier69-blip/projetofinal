@@ -71,7 +71,7 @@ with st.sidebar:
 # ==========================================
 # PÁGINA INICIAL
 # ==========================================
-
+    
 if pagina == "Início":
 
     st.header("Bem-vindo ao meu site!")
@@ -171,6 +171,6 @@ st.divider()
 
 # ALTERE o nome da autora
 st.caption(
-    f"© {datetime.now().year} | Desenvolvido por SEU NOME"
+    f"© {datetime.now().year} | Desenvolvido por Guilherme Silva Xavier"
 )
 
