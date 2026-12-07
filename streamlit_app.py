@@ -158,7 +158,7 @@ elif pagina == "Contato":
                  "email": email,
                  "mensagem": mensagem
                })
-                st.success(
+               st.success(
                     "Formulário preenchido com sucesso! "
                     "Esta é uma demonstração."
                 )
