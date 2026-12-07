@@ -154,7 +154,7 @@ elif pagina == "Contato":
         if enviar:
 
             if nome and email and mensagem:
-               url = "https://firestore" + "about:sanitized"
+               url = "https" + "://firestore." + "googleapis" + ".com/v1/projects/projeto-final-ff72b/databases/(default}/documents/histórico%20de%20dados
                dados = {
                   "fields": {
                      "nome": {"stringValue": nome},
