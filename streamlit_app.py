@@ -153,11 +153,15 @@ elif pagina == "Contato":
         if enviar:
 
             if nome and email and mensagem:
-               db.collection("histórico de dados").add({
-                 "nome": nome,
-                 "email": email,
-                 "mensagem": mensagem
-               })
+               url = "https://googleapis.com"
+               dados = {
+                  "fields": {
+                     "nome": {"stringValue": nome},
+                     "email": {"stringValue": email},
+                     "mensagem": {"stringValue": mensagem}
+                 }
+              }
+               requests.post(url, json=dados)
                st.success(
                     "Formulário preenchido com sucesso! "
                     "Esta é uma demonstração."
